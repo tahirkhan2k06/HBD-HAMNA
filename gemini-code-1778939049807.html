@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Hamna 🌸</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght=400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <section class="page active" id="page1">
+    <div class="page1-content">
+
+      <div class="gif-row">
+        <img
+          class="deco-gif"
+          src="https://media3.giphy.com/media/IzXiddo2twMmdmU8Lv/giphy.gif"
+          alt="Milk and Mocha bear romantic spinning hug with pink hearts"
+        />
+        <img
+          class="deco-gif"
+          src="https://media4.giphy.com/media/SYo1DFS8NLhhqzzjMU/giphy.gif"
+          alt="Milk and Mocha bear I love you pink heart"
+        />
+      </div>
+
+      <h1 class="welcome-title">Hey Hamna! 🌸</h1>
+      <p class="welcome-sub">Someone very special has a birthday today…</p>
+
+      <div class="heart-row">
+        <span>🌸</span><span>💕</span><span>🌺</span><span>💖</span><span>🌸</span>
+      </div>
+
+      <button class="btn-main" onclick="goToPage(2)">
+        Open Your Birthday Surprise 🎁
+      </button>
+
+      <p class="hint-text">✨ Click the button above to begin ✨</p>
+    </div>
+  </section>
+
+  <section class="page" id="page2">
+    <div class="card">
+      <img
+        class="card-gif"
+        src="https://media4.giphy.com/media/gjHkRHSuHqu99y9Yjt/giphy.gif"
+        alt="Milk and Mocha bears dancing with love hearts"
+      />
+
+      <h2 class="card-title">Happy Birthday,<br/><span class="name-highlight">Hamna!</span> 🎂</h2>
+
+      <div class="paragraph-section">
+        <p class="bday-para">
+          Today is a truly special day — the day the world became a little brighter,
+          a little warmer, and a whole lot more wonderful. <strong>You, Hamna</strong>,
+          bring joy to everyone around you with your beautiful smile and kind heart. 💕
+        </p>
+        <p class="bday-para">
+          On this magical birthday, may every wish you make come true, every dream
+          you chase lead to happiness, and every moment be filled with the people
+          and things you love the most. 🌸🌺
+        </p>
+        <p class="bday-para">
+          Here's to YOU — the most amazing girl — on your most special day! 🎉
+        </p>
+      </div>
+
+      <div class="nav-btns">
+        <button class="btn-back" onclick="goToPage(1)">← Back</button>
+        <button class="btn-main" onclick="goToPage(3)">Next → Pictures 📸</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page3">
+    <div class="card wide-card">
+      <h2 class="card-title">Beautiful Moments 📸</h2>
+      <p class="section-sub">A little gallery just for you, Hamna 🌸</p>
+
+      <div class="photo-grid">
+        <div class="photo-item">
+          <img
+            src="https://media3.giphy.com/media/IzXiddo2twMmdmU8Lv/giphy.gif"
+            alt="Milk and Mocha spinning romantic hug with pink hearts"
+          />
+          <p class="photo-caption">Always loved 🤗💕</p>
+        </div>
+
+        <div class="photo-item">
+          <img
+            src="https://media4.giphy.com/media/SYo1DFS8NLhhqzzjMU/giphy.gif"
+            alt="Milk and Mocha I love you heart"
+          />
+          <p class="photo-caption">I love you! 💖🌸</p>
+        </div>
+
+        <div class="photo-item">
+          <img
+            src="https://media4.giphy.com/media/40a8kdO2zfYTEzBuMN/giphy.gif"
+            alt="Milk and Mocha couple love happy"
+          />
+          <p class="photo-caption">You're beary special 🐻🌸</p>
+        </div>
+
+        <div class="photo-item">
+          <img
+            src="https://media1.giphy.com/media/8Fxae36AvVFSpgOTFO/giphy.gif"
+            alt="Milk and Mocha cute couple"
+          />
+          <p class="photo-caption">Pure joy & happiness ✨</p>
+        </div>
+      </div>
+
+      <p class="section-sub" style="margin-top:20px;">With love, always 💌</p>
+      <div class="gif-strip">
+        <div class="gif-strip-item">
+          <img
+            src="https://media1.giphy.com/media/Sb79pciASiTpvNk3h9/giphy.gif"
+            alt="Milk and Mocha couple love"
+          />
+          <p class="gif-strip-label">Sending love 💖</p>
+        </div>
+
+        <div class="gif-strip-item">
+          <img
+            src="https://media3.giphy.com/media/KfYxKVIw5LVNI2ZH1s/giphy.gif"
+            alt="Milk and Mocha good morning sweet"
+          />
+          <p class="gif-strip-label">Sweet wishes 🌸</p>
+        </div>
+
+        <div class="gif-strip-item">
+          <img
+            src="https://media4.giphy.com/media/eKfpB6WZeKC1DiGrj8/giphy.gif"
+            alt="Milk and Mocha there for you hug"
+          />
+          <p class="gif-strip-label">Always here 🤗</p>
+        </div>
+      </div>
+
+      <div class="nav-btns">
+        <button class="btn-back" onclick="goToPage(2)">← Back</button>
+        <button class="btn-main" onclick="goToPage(4)">Next → Blow the Cake! 🎂</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page4">
+    <div class="card">
+      <h2 class="card-title">Make a Wish, Hamna! 🌟</h2>
+      <p class="section-sub">Click the cake to blow out the candles 🎂</p>
+
+      <div class="cake-container" id="cakeContainer" onclick="blowCandles()">
+        <div class="candles-row" id="candlesRow">
+          <div class="candle" id="c1"><div class="flame" id="f1"></div></div>
+          <div class="candle" id="c2"><div class="flame" id="f2"></div></div>
+          <div class="candle" id="c3"><div class="flame" id="f3"></div></div>
+          <div class="candle" id="c4"><div class="flame" id="f4"></div></div>
+          <div class="candle" id="c5"><div class="flame" id="f5"></div></div>
+        </div>
+
+        <div class="cake-body">
+          <div class="cake-layer layer-top"><div class="frosting"></div></div>
+          <div class="cake-layer layer-mid"><div class="frosting"></div></div>
+          <div class="cake-layer layer-bot"><div class="frosting"></div></div>
+          <div class="dots">
+            <span>🌸</span><span>💕</span><span>🌸</span><span>💕</span><span>🌸</span>
+          </div>
+        </div>
+
+        <div class="cake-plate"></div>
+        <p class="cake-hint" id="cakeHint">👆 Click to blow!</p>
+      </div>
+
+      <div class="typed-message-wrap" id="typedWrap">
+        <p class="typed-message" id="typedMsg"></p>
+      </div>
+
+      <img
+        class="final-gif hidden"
+        id="finalGif"
+        src="https://media3.giphy.com/media/3q4RQY6Y8C4UpClP4U/giphy.gif"
+        alt="Milk and Mocha bears celebrating love"
+      />
+
+      <div class="nav-btns">
+        <button class="btn-back" onclick="goToPage(3)">← Back</button>
+        <button class="btn-main" onclick="goToPage(5)">Final Surprise! 💌</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page5">
+    <div class="card">
+      <img
+        class="card-gif"
+        src="https://media4.giphy.com/media/kfRKF0iqA8jyDqq1nH/giphy.gif"
+        alt="Milk and Mocha bear on pink heart"
+      />
+
+      <h2 class="card-title">With All Our Love 💖</h2>
+
+      <div class="paragraph-section">
+        <p class="bday-para final-para">
+          Hamna, you deserve all the beautiful things life has to offer.
+          May this birthday mark the beginning of your happiest chapter yet.
+        </p>
+        <p class="bday-para final-para">
+          Always keep smiling, keep shining, and never forget how truly
+          loved you are. 💕🌸
+        </p>
+      </div>
+
+      <div class="gif-strip gif-strip-final">
+        <div class="gif-strip-item">
+          <img src="https://media4.giphy.com/media/gjHkRHSuHqu99y9Yjt/giphy.gif" alt="Milk and Mocha love dance"/>
+        </div>
+        <div class="gif-strip-item">
+          <img src="https://media4.giphy.com/media/SYo1DFS8NLhhqzzjMU/giphy.gif" alt="Milk and Mocha I love you"/>
+        </div>
+        <div class="gif-strip-item">
+          <img src="https://media3.giphy.com/media/IzXiddo2twMmdmU8Lv/giphy.gif" alt="Milk and Mocha spinning hug"/>
+        </div>
+      </div>
+
+      <div class="fireworks-row">🎉🎊🌸💖🎂🌟💕🎁🌺✨</div>
+
+      <button class="btn-main" onclick="goToPage(1)" style="margin-top:24px;">
+        🔄 Replay from Start
+      </button>
+
+      <div class="nav-btns" style="margin-top:12px;">
+        <button class="btn-back" onclick="goToPage(4)">← Back</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
